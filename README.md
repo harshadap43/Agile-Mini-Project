@@ -8,7 +8,7 @@
 5.sunil pawar
 
 ## Project description
-Develop a website that allows student to manage the academic tasks. track assignment set deadline and monitor 
+Develop a website that allows student to manage the academic tasks. track assignment set deadline and monitor task completion
 ## Tools & Techologies
 -HTML
 -CSS
